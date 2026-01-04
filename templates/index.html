@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Email Validator</title>
+    <style>
+        #spinner{display:none;margin-top:20px;}
+        .loader{border:8px solid #f3f3f3;border-top:8px solid #3498db;border-radius:50%;width:50px;height:50px;animation:spin 1s linear infinite;margin:auto;}
+        @keyframes spin{0%{transform:rotate(0deg);}100%{transform:rotate(360deg);}}
+    </style>
+</head>
+<body>
+    <h1>Email Validation Tool</h1>
+    <form method="POST" enctype="multipart/form-data" onsubmit="document.getElementById('spinner').style.display='block';">
+        <input type="file" name="file" accept=".csv,.xlsx" required>
+        <button type="submit">Upload & Validate</button>
+    </form>
+    <div id="spinner">
+        <div class="loader"></div>
+        <p>Uploading... please wait.</p>
+            </div>
+</body>
+</html>
