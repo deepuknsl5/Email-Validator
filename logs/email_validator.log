@@ -1,0 +1,290 @@
+2026-01-10 11:13:47 - email_validator.workers - INFO - [workers.py:85] - Initialized ValidationWorker with 8 workers
+2026-01-10 11:13:47 - email_validator.main - INFO - [run.py:21] - ============================================================
+2026-01-10 11:13:47 - email_validator.main - INFO - [run.py:22] - Email Validator Application
+2026-01-10 11:13:47 - email_validator.main - INFO - [run.py:23] - ============================================================
+2026-01-10 11:13:47 - email_validator.main - INFO - [run.py:24] - Environment: development
+2026-01-10 11:13:47 - email_validator.main - INFO - [run.py:25] - Debug Mode: True
+2026-01-10 11:13:47 - email_validator.main - INFO - [run.py:26] - Max Workers: 8
+2026-01-10 11:13:47 - email_validator.main - INFO - [run.py:27] - Upload Folder: uploads
+2026-01-10 11:13:47 - email_validator.main - INFO - [run.py:28] - Output Folder: outputs
+2026-01-10 11:13:47 - email_validator.main - INFO - [run.py:29] - ============================================================
+2026-01-10 11:13:47 - email_validator.main - INFO - [run.py:36] - Starting Flask application...
+2026-01-10 11:13:50 - email_validator.workers - INFO - [workers.py:85] - Initialized ValidationWorker with 8 workers
+2026-01-10 11:13:50 - email_validator.main - INFO - [run.py:21] - ============================================================
+2026-01-10 11:13:50 - email_validator.main - INFO - [run.py:22] - Email Validator Application
+2026-01-10 11:13:50 - email_validator.main - INFO - [run.py:23] - ============================================================
+2026-01-10 11:13:50 - email_validator.main - INFO - [run.py:24] - Environment: development
+2026-01-10 11:13:50 - email_validator.main - INFO - [run.py:25] - Debug Mode: True
+2026-01-10 11:13:50 - email_validator.main - INFO - [run.py:26] - Max Workers: 8
+2026-01-10 11:13:50 - email_validator.main - INFO - [run.py:27] - Upload Folder: uploads
+2026-01-10 11:13:50 - email_validator.main - INFO - [run.py:28] - Output Folder: outputs
+2026-01-10 11:13:50 - email_validator.main - INFO - [run.py:29] - ============================================================
+2026-01-10 11:13:50 - email_validator.main - INFO - [run.py:36] - Starting Flask application...
+2026-01-10 11:16:06 - email_validator.webapp - INFO - [app.py:69] - File uploaded: sample_validated.csv
+2026-01-10 11:16:06 - email_validator.workers - INFO - [workers.py:66] - Created task 83a3980c-a172-4c3d-ad16-2dcbfb9dcbe0 for file sample_validated.csv
+2026-01-10 11:16:06 - email_validator.webapp - INFO - [app.py:83] - Started validation task: 83a3980c-a172-4c3d-ad16-2dcbfb9dcbe0
+2026-01-10 11:16:06 - email_validator.workers - INFO - [workers.py:143] - Read file with 1 rows and 1 columns
+2026-01-10 11:16:06 - email_validator.workers - INFO - [workers.py:161] - Found email column: email
+2026-01-10 11:16:06 - email_validator.workers - INFO - [workers.py:108] - Starting validation of 1 emails
+2026-01-10 11:16:06 - email_validator.dns - DEBUG - [dns.py:40] - Domain exists (A record): gmail.com
+2026-01-10 11:16:06 - email_validator.dns - DEBUG - [dns.py:105] - Found 5 MX record(s) for gmail.com
+2026-01-10 11:16:06 - email_validator.smtp - DEBUG - [smtp.py:54] - Connecting to SMTP server: gmail-smtp-in.l.google.com
+2026-01-10 11:16:09 - email_validator.smtp - DEBUG - [smtp.py:69] - SMTP response for deepikakansal543@gmail.com: 550 - b"5.1.1 The email account that you tried to reach does not exist. Please try\n5.1.1 double-checking the recipient's email address for typos or\n5.1.1 unnecessary spaces. For more information, go to\n5.1.1  https://support.google.com/mail/?p=NoSuchUser d9443c01a7336-2a3e3c37dd1si189410255ad.17 - gsmtp"
+2026-01-10 11:16:09 - email_validator.smtp - DEBUG - [smtp.py:144] - User not found: deepikakansal543@gmail.com
+2026-01-10 11:16:10 - email_validator.smtp - DEBUG - [smtp.py:54] - Connecting to SMTP server: alt1.gmail-smtp-in.l.google.com
+2026-01-10 11:16:13 - email_validator.smtp - DEBUG - [smtp.py:69] - SMTP response for deepikakansal543@gmail.com: 550 - b"5.1.1 The email account that you tried to reach does not exist. Please try\n5.1.1 double-checking the recipient's email address for typos or\n5.1.1 unnecessary spaces. For more information, go to\n5.1.1  https://support.google.com/mail/?p=NoSuchUser d9443c01a7336-2a3e3cd6363si192874015ad.187 - gsmtp"
+2026-01-10 11:16:13 - email_validator.smtp - DEBUG - [smtp.py:144] - User not found: deepikakansal543@gmail.com
+2026-01-10 11:16:13 - email_validator.smtp - DEBUG - [smtp.py:54] - Connecting to SMTP server: alt2.gmail-smtp-in.l.google.com
+2026-01-10 11:16:16 - email_validator.smtp - DEBUG - [smtp.py:69] - SMTP response for deepikakansal543@gmail.com: 550 - b"5.1.1 The email account that you tried to reach does not exist. Please try\n5.1.1 double-checking the recipient's email address for typos or\n5.1.1 unnecessary spaces. For more information, go to\n5.1.1  https://support.google.com/mail/?p=NoSuchUser 5a478bee46e88-2b1707dd8d9si34682222eec.93 - gsmtp"
+2026-01-10 11:16:16 - email_validator.smtp - DEBUG - [smtp.py:144] - User not found: deepikakansal543@gmail.com
+2026-01-10 11:16:16 - email_validator.smtp - DEBUG - [smtp.py:54] - Connecting to SMTP server: alt3.gmail-smtp-in.l.google.com
+2026-01-10 11:16:18 - email_validator.smtp - DEBUG - [smtp.py:69] - SMTP response for deepikakansal543@gmail.com: 550 - b"5.1.1 The email account that you tried to reach does not exist. Please try\n5.1.1 double-checking the recipient's email address for typos or\n5.1.1 unnecessary spaces. For more information, go to\n5.1.1  https://support.google.com/mail/?p=NoSuchUser 5a478bee46e88-2b170794ab5si33610828eec.49 - gsmtp"
+2026-01-10 11:16:18 - email_validator.smtp - DEBUG - [smtp.py:144] - User not found: deepikakansal543@gmail.com
+2026-01-10 11:16:19 - email_validator.smtp - DEBUG - [smtp.py:54] - Connecting to SMTP server: alt4.gmail-smtp-in.l.google.com
+2026-01-10 11:16:21 - email_validator.smtp - DEBUG - [smtp.py:69] - SMTP response for deepikakansal543@gmail.com: 550 - b"5.1.1 The email account that you tried to reach does not exist. Please try\n5.1.1 double-checking the recipient's email address for typos or\n5.1.1 unnecessary spaces. For more information, go to\n5.1.1  https://support.google.com/mail/?p=NoSuchUser 5a478bee46e88-2b170685c00si35798616eec.17 - gsmtp"
+2026-01-10 11:16:21 - email_validator.smtp - DEBUG - [smtp.py:144] - User not found: deepikakansal543@gmail.com
+2026-01-10 11:16:22 - email_validator.engine - INFO - [engine.py:91] - Validation complete for deepikakansal543@gmail.com: Invalid
+2026-01-10 11:16:22 - email_validator.workers - INFO - [workers.py:216] - Progress: 1/1 (100%)
+2026-01-10 11:16:22 - email_validator.workers - INFO - [workers.py:236] - Saved validated file: sample_validated_validated.csv
+2026-01-10 11:16:27 - email_validator.workers - INFO - [workers.py:85] - Initialized ValidationWorker with 8 workers
+2026-01-10 11:16:27 - email_validator.main - INFO - [run.py:21] - ============================================================
+2026-01-10 11:16:27 - email_validator.main - INFO - [run.py:22] - Email Validator Application
+2026-01-10 11:16:27 - email_validator.main - INFO - [run.py:23] - ============================================================
+2026-01-10 11:16:27 - email_validator.main - INFO - [run.py:24] - Environment: development
+2026-01-10 11:16:27 - email_validator.main - INFO - [run.py:25] - Debug Mode: True
+2026-01-10 11:16:27 - email_validator.main - INFO - [run.py:26] - Max Workers: 8
+2026-01-10 11:16:27 - email_validator.main - INFO - [run.py:27] - Upload Folder: uploads
+2026-01-10 11:16:27 - email_validator.main - INFO - [run.py:28] - Output Folder: outputs
+2026-01-10 11:16:27 - email_validator.main - INFO - [run.py:29] - ============================================================
+2026-01-10 11:16:27 - email_validator.main - INFO - [run.py:36] - Starting Flask application...
+2026-01-10 11:16:51 - email_validator.webapp - INFO - [app.py:69] - File uploaded: raw_data.xlsx
+2026-01-10 11:16:51 - email_validator.workers - INFO - [workers.py:66] - Created task 953a874f-ac03-4e48-8157-d06209a62562 for file raw_data.xlsx
+2026-01-10 11:16:51 - email_validator.webapp - INFO - [app.py:83] - Started validation task: 953a874f-ac03-4e48-8157-d06209a62562
+2026-01-10 11:16:53 - email_validator.workers - INFO - [workers.py:143] - Read file with 1866 rows and 3 columns
+2026-01-10 11:16:53 - email_validator.workers - ERROR - [workers.py:177] - No email column found. Available columns: Disease, Count of Disease Occurrence, Symptom. Expected one of: Email, Email ID, EMAIL_ID, EmailId, Email Address...
+2026-01-10 11:19:06 - email_validator.workers - INFO - [workers.py:85] - Initialized ValidationWorker with 8 workers
+2026-01-10 11:19:06 - email_validator.main - INFO - [run.py:21] - ============================================================
+2026-01-10 11:19:06 - email_validator.main - INFO - [run.py:22] - Email Validator Application
+2026-01-10 11:19:06 - email_validator.main - INFO - [run.py:23] - ============================================================
+2026-01-10 11:19:06 - email_validator.main - INFO - [run.py:24] - Environment: development
+2026-01-10 11:19:06 - email_validator.main - INFO - [run.py:25] - Debug Mode: True
+2026-01-10 11:19:06 - email_validator.main - INFO - [run.py:26] - Max Workers: 8
+2026-01-10 11:19:06 - email_validator.main - INFO - [run.py:27] - Upload Folder: uploads
+2026-01-10 11:19:06 - email_validator.main - INFO - [run.py:28] - Output Folder: outputs
+2026-01-10 11:19:06 - email_validator.main - INFO - [run.py:29] - ============================================================
+2026-01-10 11:19:06 - email_validator.main - INFO - [run.py:36] - Starting Flask application...
+2026-01-10 11:19:08 - email_validator.workers - INFO - [workers.py:85] - Initialized ValidationWorker with 8 workers
+2026-01-10 11:19:08 - email_validator.main - INFO - [run.py:21] - ============================================================
+2026-01-10 11:19:08 - email_validator.main - INFO - [run.py:22] - Email Validator Application
+2026-01-10 11:19:08 - email_validator.main - INFO - [run.py:23] - ============================================================
+2026-01-10 11:19:08 - email_validator.main - INFO - [run.py:24] - Environment: development
+2026-01-10 11:19:08 - email_validator.main - INFO - [run.py:25] - Debug Mode: True
+2026-01-10 11:19:08 - email_validator.main - INFO - [run.py:26] - Max Workers: 8
+2026-01-10 11:19:08 - email_validator.main - INFO - [run.py:27] - Upload Folder: uploads
+2026-01-10 11:19:08 - email_validator.main - INFO - [run.py:28] - Output Folder: outputs
+2026-01-10 11:19:08 - email_validator.main - INFO - [run.py:29] - ============================================================
+2026-01-10 11:19:08 - email_validator.main - INFO - [run.py:36] - Starting Flask application...
+2026-01-10 11:19:39 - email_validator.webapp - INFO - [app.py:69] - File uploaded: sample_validated.csv
+2026-01-10 11:19:39 - email_validator.workers - INFO - [workers.py:66] - Created task 6c2cd84c-f893-4d7a-8d99-7cc346979dab for file sample_validated.csv
+2026-01-10 11:19:39 - email_validator.webapp - INFO - [app.py:83] - Started validation task: 6c2cd84c-f893-4d7a-8d99-7cc346979dab
+2026-01-10 11:19:39 - email_validator.workers - INFO - [workers.py:143] - Read file with 1 rows and 1 columns
+2026-01-10 11:19:39 - email_validator.workers - INFO - [workers.py:161] - Found email column: email
+2026-01-10 11:19:39 - email_validator.workers - INFO - [workers.py:108] - Starting validation of 1 emails
+2026-01-10 11:19:39 - email_validator.dns - DEBUG - [dns.py:40] - Domain exists (A record): gmail.com
+2026-01-10 11:19:39 - email_validator.dns - DEBUG - [dns.py:105] - Found 5 MX record(s) for gmail.com
+2026-01-10 11:19:39 - email_validator.smtp - DEBUG - [smtp.py:54] - Connecting to SMTP server: gmail-smtp-in.l.google.com
+2026-01-10 11:19:41 - email_validator.smtp - DEBUG - [smtp.py:69] - SMTP response for deepikakansal543@gmail.com: 550 - b"5.1.1 The email account that you tried to reach does not exist. Please try\n5.1.1 double-checking the recipient's email address for typos or\n5.1.1 unnecessary spaces. For more information, go to\n5.1.1  https://support.google.com/mail/?p=NoSuchUser d2e1a72fcca58-819c78a7e55si19914030b3a.306 - gsmtp"
+2026-01-10 11:19:41 - email_validator.smtp - DEBUG - [smtp.py:144] - User not found: deepikakansal543@gmail.com
+2026-01-10 11:19:41 - email_validator.smtp - DEBUG - [smtp.py:54] - Connecting to SMTP server: alt1.gmail-smtp-in.l.google.com
+2026-01-10 11:19:42 - email_validator.smtp - DEBUG - [smtp.py:69] - SMTP response for deepikakansal543@gmail.com: 550 - b"5.1.1 The email account that you tried to reach does not exist. Please try\n5.1.1 double-checking the recipient's email address for typos or\n5.1.1 unnecessary spaces. For more information, go to\n5.1.1  https://support.google.com/mail/?p=NoSuchUser d2e1a72fcca58-81f219dc715si3383335b3a.5 - gsmtp"
+2026-01-10 11:19:42 - email_validator.smtp - DEBUG - [smtp.py:144] - User not found: deepikakansal543@gmail.com
+2026-01-10 11:19:43 - email_validator.smtp - DEBUG - [smtp.py:54] - Connecting to SMTP server: alt2.gmail-smtp-in.l.google.com
+2026-01-10 11:19:44 - email_validator.smtp - DEBUG - [smtp.py:69] - SMTP response for deepikakansal543@gmail.com: 550 - b"5.1.1 The email account that you tried to reach does not exist. Please try\n5.1.1 double-checking the recipient's email address for typos or\n5.1.1 unnecessary spaces. For more information, go to\n5.1.1  https://support.google.com/mail/?p=NoSuchUser a92af1059eb24-121f24ad27esi39187908c88.76 - gsmtp"
+2026-01-10 11:19:44 - email_validator.smtp - DEBUG - [smtp.py:144] - User not found: deepikakansal543@gmail.com
+2026-01-10 11:19:45 - email_validator.smtp - DEBUG - [smtp.py:54] - Connecting to SMTP server: alt3.gmail-smtp-in.l.google.com
+2026-01-10 11:19:47 - email_validator.smtp - DEBUG - [smtp.py:69] - SMTP response for deepikakansal543@gmail.com: 550 - b"5.1.1 The email account that you tried to reach does not exist. Please try\n5.1.1 double-checking the recipient's email address for typos or\n5.1.1 unnecessary spaces. For more information, go to\n5.1.1  https://support.google.com/mail/?p=NoSuchUser 5a478bee46e88-2b1706b4b69si36923940eec.34 - gsmtp"
+2026-01-10 11:19:47 - email_validator.smtp - DEBUG - [smtp.py:144] - User not found: deepikakansal543@gmail.com
+2026-01-10 11:19:47 - email_validator.smtp - DEBUG - [smtp.py:54] - Connecting to SMTP server: alt4.gmail-smtp-in.l.google.com
+2026-01-10 11:19:48 - email_validator.smtp - DEBUG - [smtp.py:69] - SMTP response for deepikakansal543@gmail.com: 550 - b"5.1.1 The email account that you tried to reach does not exist. Please try\n5.1.1 double-checking the recipient's email address for typos or\n5.1.1 unnecessary spaces. For more information, go to\n5.1.1  https://support.google.com/mail/?p=NoSuchUser 5a478bee46e88-2b1707dd124si35035931eec.82 - gsmtp"
+2026-01-10 11:19:48 - email_validator.smtp - DEBUG - [smtp.py:144] - User not found: deepikakansal543@gmail.com
+2026-01-10 11:19:49 - email_validator.engine - INFO - [engine.py:91] - Validation complete for deepikakansal543@gmail.com: Invalid
+2026-01-10 11:19:49 - email_validator.workers - INFO - [workers.py:216] - Progress: 1/1 (100%)
+2026-01-10 11:19:49 - email_validator.workers - INFO - [workers.py:236] - Saved validated file: sample_validated_validated.csv
+2026-01-10 11:19:50 - email_validator.workers - INFO - [workers.py:260] - Saved summary file: sample_validated_summary.xlsx
+2026-01-10 11:19:50 - email_validator.workers - INFO - [workers.py:268] - Validation complete - Valid: 0, Invalid: 1, Likely Valid: 0, Errors: 0
+2026-01-10 11:19:50 - email_validator.workers - INFO - [workers.py:122] - Task 6c2cd84c-f893-4d7a-8d99-7cc346979dab completed successfully
+2026-01-10 18:13:45 - email_validator.workers - INFO - [workers.py:85] - Initialized ValidationWorker with 8 workers
+2026-01-10 18:13:45 - email_validator.main - INFO - [run.py:21] - ============================================================
+2026-01-10 18:13:45 - email_validator.main - INFO - [run.py:22] - Email Validator Application
+2026-01-10 18:13:45 - email_validator.main - INFO - [run.py:23] - ============================================================
+2026-01-10 18:13:45 - email_validator.main - INFO - [run.py:24] - Environment: development
+2026-01-10 18:13:45 - email_validator.main - INFO - [run.py:25] - Debug Mode: True
+2026-01-10 18:13:45 - email_validator.main - INFO - [run.py:26] - Max Workers: 8
+2026-01-10 18:13:45 - email_validator.main - INFO - [run.py:27] - Upload Folder: uploads
+2026-01-10 18:13:45 - email_validator.main - INFO - [run.py:28] - Output Folder: outputs
+2026-01-10 18:13:45 - email_validator.main - INFO - [run.py:29] - ============================================================
+2026-01-10 18:13:45 - email_validator.main - INFO - [run.py:36] - Starting Flask application...
+2026-01-10 18:13:51 - email_validator.workers - INFO - [workers.py:85] - Initialized ValidationWorker with 8 workers
+2026-01-10 18:13:51 - email_validator.main - INFO - [run.py:21] - ============================================================
+2026-01-10 18:13:52 - email_validator.main - INFO - [run.py:22] - Email Validator Application
+2026-01-10 18:13:52 - email_validator.main - INFO - [run.py:23] - ============================================================
+2026-01-10 18:13:52 - email_validator.main - INFO - [run.py:24] - Environment: development
+2026-01-10 18:13:52 - email_validator.main - INFO - [run.py:25] - Debug Mode: True
+2026-01-10 18:13:52 - email_validator.main - INFO - [run.py:26] - Max Workers: 8
+2026-01-10 18:13:52 - email_validator.main - INFO - [run.py:27] - Upload Folder: uploads
+2026-01-10 18:13:52 - email_validator.main - INFO - [run.py:28] - Output Folder: outputs
+2026-01-10 18:13:52 - email_validator.main - INFO - [run.py:29] - ============================================================
+2026-01-10 18:13:52 - email_validator.main - INFO - [run.py:36] - Starting Flask application...
+2026-01-10 18:14:00 - email_validator.workers - INFO - [workers.py:85] - Initialized ValidationWorker with 8 workers
+2026-01-10 18:14:00 - email_validator.main - INFO - [run.py:21] - ============================================================
+2026-01-10 18:14:00 - email_validator.main - INFO - [run.py:22] - Email Validator Application
+2026-01-10 18:14:00 - email_validator.main - INFO - [run.py:23] - ============================================================
+2026-01-10 18:14:00 - email_validator.main - INFO - [run.py:24] - Environment: development
+2026-01-10 18:14:00 - email_validator.main - INFO - [run.py:25] - Debug Mode: True
+2026-01-10 18:14:00 - email_validator.main - INFO - [run.py:26] - Max Workers: 8
+2026-01-10 18:14:00 - email_validator.main - INFO - [run.py:27] - Upload Folder: uploads
+2026-01-10 18:14:00 - email_validator.main - INFO - [run.py:28] - Output Folder: outputs
+2026-01-10 18:14:00 - email_validator.main - INFO - [run.py:29] - ============================================================
+2026-01-10 18:14:00 - email_validator.main - INFO - [run.py:36] - Starting Flask application...
+2026-01-10 18:20:56 - email_validator.workers - INFO - [workers.py:85] - Initialized ValidationWorker with 8 workers
+2026-01-10 18:20:56 - email_validator.main - INFO - [run.py:21] - ============================================================
+2026-01-10 18:20:56 - email_validator.main - INFO - [run.py:22] - Email Validator Application
+2026-01-10 18:20:56 - email_validator.main - INFO - [run.py:23] - ============================================================
+2026-01-10 18:20:56 - email_validator.main - INFO - [run.py:24] - Environment: development
+2026-01-10 18:20:56 - email_validator.main - INFO - [run.py:25] - Debug Mode: True
+2026-01-10 18:20:56 - email_validator.main - INFO - [run.py:26] - Max Workers: 8
+2026-01-10 18:20:56 - email_validator.main - INFO - [run.py:27] - Upload Folder: uploads
+2026-01-10 18:20:56 - email_validator.main - INFO - [run.py:28] - Output Folder: outputs
+2026-01-10 18:20:56 - email_validator.main - INFO - [run.py:29] - ============================================================
+2026-01-10 18:20:56 - email_validator.main - INFO - [run.py:36] - Starting Flask application...
+2026-01-10 18:22:10 - email_validator.workers - INFO - [workers.py:85] - Initialized ValidationWorker with 8 workers
+2026-01-10 18:22:10 - email_validator.main - INFO - [run.py:21] - ============================================================
+2026-01-10 18:22:10 - email_validator.main - INFO - [run.py:22] - Email Validator Application
+2026-01-10 18:22:10 - email_validator.main - INFO - [run.py:23] - ============================================================
+2026-01-10 18:22:10 - email_validator.main - INFO - [run.py:24] - Environment: development
+2026-01-10 18:22:10 - email_validator.main - INFO - [run.py:25] - Debug Mode: True
+2026-01-10 18:22:10 - email_validator.main - INFO - [run.py:26] - Max Workers: 8
+2026-01-10 18:22:10 - email_validator.main - INFO - [run.py:27] - Upload Folder: uploads
+2026-01-10 18:22:10 - email_validator.main - INFO - [run.py:28] - Output Folder: outputs
+2026-01-10 18:22:10 - email_validator.main - INFO - [run.py:29] - ============================================================
+2026-01-10 18:22:10 - email_validator.main - INFO - [run.py:36] - Starting Flask application...
+2026-01-10 18:24:30 - email_validator.webapp - INFO - [app.py:69] - File uploaded: raw_data.xlsx
+2026-01-10 18:24:30 - email_validator.workers - INFO - [workers.py:66] - Created task 83e2b87d-2b13-42ff-84bd-a89f67afaa5f for file raw_data.xlsx
+2026-01-10 18:24:30 - email_validator.webapp - INFO - [app.py:83] - Started validation task: 83e2b87d-2b13-42ff-84bd-a89f67afaa5f
+2026-01-10 18:24:33 - email_validator.workers - INFO - [workers.py:85] - Initialized ValidationWorker with 8 workers
+2026-01-10 18:24:33 - email_validator.main - INFO - [run.py:21] - ============================================================
+2026-01-10 18:24:33 - email_validator.main - INFO - [run.py:22] - Email Validator Application
+2026-01-10 18:24:33 - email_validator.main - INFO - [run.py:23] - ============================================================
+2026-01-10 18:24:33 - email_validator.main - INFO - [run.py:24] - Environment: development
+2026-01-10 18:24:33 - email_validator.main - INFO - [run.py:25] - Debug Mode: True
+2026-01-10 18:24:33 - email_validator.main - INFO - [run.py:26] - Max Workers: 8
+2026-01-10 18:24:33 - email_validator.main - INFO - [run.py:27] - Upload Folder: uploads
+2026-01-10 18:24:33 - email_validator.main - INFO - [run.py:28] - Output Folder: outputs
+2026-01-10 18:24:33 - email_validator.main - INFO - [run.py:29] - ============================================================
+2026-01-10 18:24:33 - email_validator.main - INFO - [run.py:36] - Starting Flask application...
+2026-01-10 18:24:41 - email_validator.webapp - INFO - [app.py:69] - File uploaded: raw_data.xlsx
+2026-01-10 18:24:41 - email_validator.workers - INFO - [workers.py:66] - Created task b23f15c0-b201-435f-9183-2a3ce318d2be for file raw_data.xlsx
+2026-01-10 18:24:41 - email_validator.webapp - INFO - [app.py:83] - Started validation task: b23f15c0-b201-435f-9183-2a3ce318d2be
+2026-01-10 18:24:42 - email_validator.workers - INFO - [workers.py:143] - Read file with 1866 rows and 3 columns
+2026-01-10 18:24:42 - email_validator.workers - ERROR - [workers.py:177] - No email column found. Available columns: Disease, Count of Disease Occurrence, Symptom. Expected one of: Email, Email ID, EMAIL_ID, EmailId, Email Address...
+2026-01-10 18:25:00 - email_validator.workers - INFO - [workers.py:85] - Initialized ValidationWorker with 8 workers
+2026-01-10 18:25:00 - email_validator.main - INFO - [run.py:21] - ============================================================
+2026-01-10 18:25:00 - email_validator.main - INFO - [run.py:22] - Email Validator Application
+2026-01-10 18:25:00 - email_validator.main - INFO - [run.py:23] - ============================================================
+2026-01-10 18:25:00 - email_validator.main - INFO - [run.py:24] - Environment: development
+2026-01-10 18:25:00 - email_validator.main - INFO - [run.py:25] - Debug Mode: True
+2026-01-10 18:25:00 - email_validator.main - INFO - [run.py:26] - Max Workers: 8
+2026-01-10 18:25:00 - email_validator.main - INFO - [run.py:27] - Upload Folder: uploads
+2026-01-10 18:25:00 - email_validator.main - INFO - [run.py:28] - Output Folder: outputs
+2026-01-10 18:25:00 - email_validator.main - INFO - [run.py:29] - ============================================================
+2026-01-10 18:25:00 - email_validator.main - INFO - [run.py:36] - Starting Flask application...
+2026-01-10 18:25:02 - email_validator.workers - INFO - [workers.py:85] - Initialized ValidationWorker with 8 workers
+2026-01-10 18:25:02 - email_validator.main - INFO - [run.py:21] - ============================================================
+2026-01-10 18:25:02 - email_validator.main - INFO - [run.py:22] - Email Validator Application
+2026-01-10 18:25:02 - email_validator.main - INFO - [run.py:23] - ============================================================
+2026-01-10 18:25:02 - email_validator.main - INFO - [run.py:24] - Environment: development
+2026-01-10 18:25:02 - email_validator.main - INFO - [run.py:25] - Debug Mode: True
+2026-01-10 18:25:02 - email_validator.main - INFO - [run.py:26] - Max Workers: 8
+2026-01-10 18:25:02 - email_validator.main - INFO - [run.py:27] - Upload Folder: uploads
+2026-01-10 18:25:02 - email_validator.main - INFO - [run.py:28] - Output Folder: outputs
+2026-01-10 18:25:02 - email_validator.main - INFO - [run.py:29] - ============================================================
+2026-01-10 18:25:02 - email_validator.main - INFO - [run.py:36] - Starting Flask application...
+2026-01-10 18:25:12 - email_validator.webapp - INFO - [app.py:69] - File uploaded: raw_data.xlsx
+2026-01-10 18:25:12 - email_validator.workers - INFO - [workers.py:66] - Created task de372595-3fef-4d47-abba-d1f580c49615 for file raw_data.xlsx
+2026-01-10 18:25:12 - email_validator.webapp - INFO - [app.py:83] - Started validation task: de372595-3fef-4d47-abba-d1f580c49615
+2026-01-10 18:25:13 - email_validator.workers - INFO - [workers.py:143] - Read file with 1866 rows and 3 columns
+2026-01-10 18:25:13 - email_validator.workers - ERROR - [workers.py:177] - No email column found. Available columns: Disease, Count of Disease Occurrence, Symptom. Expected one of: Email, Email ID, EMAIL_ID, EmailId, Email Address...
+2026-01-10 18:25:14 - email_validator.webapp - INFO - [app.py:69] - File uploaded: raw_data.xlsx
+2026-01-10 18:25:14 - email_validator.workers - INFO - [workers.py:66] - Created task 29acb929-1d91-418c-928a-afe05ffb8fa8 for file raw_data.xlsx
+2026-01-10 18:25:14 - email_validator.webapp - INFO - [app.py:83] - Started validation task: 29acb929-1d91-418c-928a-afe05ffb8fa8
+2026-01-10 18:25:14 - email_validator.workers - INFO - [workers.py:143] - Read file with 1866 rows and 3 columns
+2026-01-10 18:25:14 - email_validator.workers - ERROR - [workers.py:177] - No email column found. Available columns: Disease, Count of Disease Occurrence, Symptom. Expected one of: Email, Email ID, EMAIL_ID, EmailId, Email Address...
+2026-01-10 18:27:24 - email_validator.webapp - INFO - [app.py:69] - File uploaded: sample_validated.csv
+2026-01-10 18:27:24 - email_validator.workers - INFO - [workers.py:66] - Created task d0171b7b-61d1-47cf-8e74-3dc927dd3a80 for file sample_validated.csv
+2026-01-10 18:27:24 - email_validator.webapp - INFO - [app.py:83] - Started validation task: d0171b7b-61d1-47cf-8e74-3dc927dd3a80
+2026-01-10 18:27:24 - email_validator.workers - INFO - [workers.py:143] - Read file with 1 rows and 1 columns
+2026-01-10 18:27:24 - email_validator.workers - INFO - [workers.py:161] - Found email column: email
+2026-01-10 18:27:24 - email_validator.workers - INFO - [workers.py:108] - Starting validation of 1 emails
+2026-01-10 18:27:24 - email_validator.dns - DEBUG - [dns.py:40] - Domain exists (A record): gmail.com
+2026-01-10 18:27:24 - email_validator.dns - DEBUG - [dns.py:105] - Found 5 MX record(s) for gmail.com
+2026-01-10 18:27:24 - email_validator.smtp - DEBUG - [smtp.py:54] - Connecting to SMTP server: gmail-smtp-in.l.google.com
+2026-01-10 18:27:25 - email_validator.smtp - DEBUG - [smtp.py:69] - SMTP response for deepikakansal543@gmail.com: 550 - b"5.1.1 The email account that you tried to reach does not exist. Please try\n5.1.1 double-checking the recipient's email address for typos or\n5.1.1 unnecessary spaces. For more information, go to\n5.1.1  https://support.google.com/mail/?p=NoSuchUser d9443c01a7336-2a3e3cd6363si203161465ad.187 - gsmtp"
+2026-01-10 18:27:25 - email_validator.smtp - DEBUG - [smtp.py:144] - User not found: deepikakansal543@gmail.com
+2026-01-10 18:27:25 - email_validator.webapp - INFO - [app.py:69] - File uploaded: sample_validated.csv
+2026-01-10 18:27:25 - email_validator.workers - INFO - [workers.py:66] - Created task a601cbeb-1aab-4eaf-8b3c-24ad1082fcbf for file sample_validated.csv
+2026-01-10 18:27:25 - email_validator.webapp - INFO - [app.py:83] - Started validation task: a601cbeb-1aab-4eaf-8b3c-24ad1082fcbf
+2026-01-10 18:27:25 - email_validator.workers - INFO - [workers.py:143] - Read file with 1 rows and 1 columns
+2026-01-10 18:27:25 - email_validator.workers - INFO - [workers.py:161] - Found email column: email
+2026-01-10 18:27:25 - email_validator.workers - INFO - [workers.py:108] - Starting validation of 1 emails
+2026-01-10 18:27:25 - email_validator.dns - DEBUG - [dns.py:40] - Domain exists (A record): gmail.com
+2026-01-10 18:27:25 - email_validator.dns - DEBUG - [dns.py:105] - Found 5 MX record(s) for gmail.com
+2026-01-10 18:27:25 - email_validator.smtp - DEBUG - [smtp.py:54] - Connecting to SMTP server: gmail-smtp-in.l.google.com
+2026-01-10 18:27:25 - email_validator.smtp - DEBUG - [smtp.py:54] - Connecting to SMTP server: alt1.gmail-smtp-in.l.google.com
+2026-01-10 18:27:26 - email_validator.smtp - DEBUG - [smtp.py:69] - SMTP response for deepikakansal543@gmail.com: 550 - b"5.1.1 The email account that you tried to reach does not exist. Please try\n5.1.1 double-checking the recipient's email address for typos or\n5.1.1 unnecessary spaces. For more information, go to\n5.1.1  https://support.google.com/mail/?p=NoSuchUser d2e1a72fcca58-819c63d2939si24653245b3a.151 - gsmtp"
+2026-01-10 18:27:26 - email_validator.smtp - DEBUG - [smtp.py:144] - User not found: deepikakansal543@gmail.com
+2026-01-10 18:27:26 - email_validator.smtp - DEBUG - [smtp.py:54] - Connecting to SMTP server: alt1.gmail-smtp-in.l.google.com
+2026-01-10 18:27:26 - email_validator.smtp - DEBUG - [smtp.py:69] - SMTP response for deepikakansal543@gmail.com: 550 - b"5.1.1 The email account that you tried to reach does not exist. Please try\n5.1.1 double-checking the recipient's email address for typos or\n5.1.1 unnecessary spaces. For more information, go to\n5.1.1  https://support.google.com/mail/?p=NoSuchUser d9443c01a7336-2a3e3cb5c88si196439325ad.101 - gsmtp"
+2026-01-10 18:27:26 - email_validator.smtp - DEBUG - [smtp.py:144] - User not found: deepikakansal543@gmail.com
+2026-01-10 18:27:27 - email_validator.smtp - DEBUG - [smtp.py:54] - Connecting to SMTP server: alt2.gmail-smtp-in.l.google.com
+2026-01-10 18:27:28 - email_validator.smtp - DEBUG - [smtp.py:69] - SMTP response for deepikakansal543@gmail.com: 550 - b"5.1.1 The email account that you tried to reach does not exist. Please try\n5.1.1 double-checking the recipient's email address for typos or\n5.1.1 unnecessary spaces. For more information, go to\n5.1.1  https://support.google.com/mail/?p=NoSuchUser d2e1a72fcca58-819c67dbc5bsi25079935b3a.178 - gsmtp"
+2026-01-10 18:27:28 - email_validator.smtp - DEBUG - [smtp.py:144] - User not found: deepikakansal543@gmail.com
+2026-01-10 18:27:28 - email_validator.smtp - DEBUG - [smtp.py:54] - Connecting to SMTP server: alt2.gmail-smtp-in.l.google.com
+2026-01-10 18:27:28 - email_validator.smtp - DEBUG - [smtp.py:69] - SMTP response for deepikakansal543@gmail.com: 550 - b"5.1.1 The email account that you tried to reach does not exist. Please try\n5.1.1 double-checking the recipient's email address for typos or\n5.1.1 unnecessary spaces. For more information, go to\n5.1.1  https://support.google.com/mail/?p=NoSuchUser 5a478bee46e88-2b1707b446bsi38095190eec.67 - gsmtp"
+2026-01-10 18:27:28 - email_validator.smtp - DEBUG - [smtp.py:144] - User not found: deepikakansal543@gmail.com
+2026-01-10 18:27:28 - email_validator.smtp - DEBUG - [smtp.py:54] - Connecting to SMTP server: alt3.gmail-smtp-in.l.google.com
+2026-01-10 18:27:29 - email_validator.smtp - DEBUG - [smtp.py:69] - SMTP response for deepikakansal543@gmail.com: 550 - b"5.1.1 The email account that you tried to reach does not exist. Please try\n5.1.1 double-checking the recipient's email address for typos or\n5.1.1 unnecessary spaces. For more information, go to\n5.1.1  https://support.google.com/mail/?p=NoSuchUser a92af1059eb24-121f243661esi41660720c88.13 - gsmtp"
+2026-01-10 18:27:29 - email_validator.smtp - DEBUG - [smtp.py:144] - User not found: deepikakansal543@gmail.com
+2026-01-10 18:27:30 - email_validator.smtp - DEBUG - [smtp.py:54] - Connecting to SMTP server: alt3.gmail-smtp-in.l.google.com
+2026-01-10 18:27:30 - email_validator.smtp - DEBUG - [smtp.py:69] - SMTP response for deepikakansal543@gmail.com: 550 - b"5.1.1 The email account that you tried to reach does not exist. Please try\n5.1.1 double-checking the recipient's email address for typos or\n5.1.1 unnecessary spaces. For more information, go to\n5.1.1  https://support.google.com/mail/?p=NoSuchUser 5a478bee46e88-2b17079191esi40272320eec.47 - gsmtp"
+2026-01-10 18:27:30 - email_validator.smtp - DEBUG - [smtp.py:144] - User not found: deepikakansal543@gmail.com
+2026-01-10 18:27:30 - email_validator.smtp - DEBUG - [smtp.py:54] - Connecting to SMTP server: alt4.gmail-smtp-in.l.google.com
+2026-01-10 18:27:31 - email_validator.smtp - DEBUG - [smtp.py:69] - SMTP response for deepikakansal543@gmail.com: 550 - b"5.1.1 The email account that you tried to reach does not exist. Please try\n5.1.1 double-checking the recipient's email address for typos or\n5.1.1 unnecessary spaces. For more information, go to\n5.1.1  https://support.google.com/mail/?p=NoSuchUser 5a478bee46e88-2b1707dd5e5si53370018eec.85 - gsmtp"
+2026-01-10 18:27:31 - email_validator.smtp - DEBUG - [smtp.py:144] - User not found: deepikakansal543@gmail.com
+2026-01-10 18:27:31 - email_validator.smtp - DEBUG - [smtp.py:54] - Connecting to SMTP server: alt4.gmail-smtp-in.l.google.com
+2026-01-10 18:27:31 - email_validator.smtp - DEBUG - [smtp.py:69] - SMTP response for deepikakansal543@gmail.com: 550 - b"5.1.1 The email account that you tried to reach does not exist. Please try\n5.1.1 double-checking the recipient's email address for typos or\n5.1.1 unnecessary spaces. For more information, go to\n5.1.1  https://support.google.com/mail/?p=NoSuchUser 5a478bee46e88-2b1707bbcd4si35851686eec.80 - gsmtp"
+2026-01-10 18:27:31 - email_validator.smtp - DEBUG - [smtp.py:144] - User not found: deepikakansal543@gmail.com
+2026-01-10 18:27:32 - email_validator.engine - INFO - [engine.py:91] - Validation complete for deepikakansal543@gmail.com: Invalid
+2026-01-10 18:27:32 - email_validator.workers - INFO - [workers.py:216] - Progress: 1/1 (100%)
+2026-01-10 18:27:32 - email_validator.workers - INFO - [workers.py:236] - Saved validated file: sample_validated_validated.csv
+2026-01-10 18:27:32 - email_validator.workers - INFO - [workers.py:260] - Saved summary file: sample_validated_summary.xlsx
+2026-01-10 18:27:32 - email_validator.workers - INFO - [workers.py:268] - Validation complete - Valid: 0, Invalid: 1, Likely Valid: 0, Errors: 0
+2026-01-10 18:27:32 - email_validator.workers - INFO - [workers.py:122] - Task d0171b7b-61d1-47cf-8e74-3dc927dd3a80 completed successfully
+2026-01-10 18:27:32 - email_validator.smtp - DEBUG - [smtp.py:69] - SMTP response for deepikakansal543@gmail.com: 550 - b"5.1.1 The email account that you tried to reach does not exist. Please try\n5.1.1 double-checking the recipient's email address for typos or\n5.1.1 unnecessary spaces. For more information, go to\n5.1.1  https://support.google.com/mail/?p=NoSuchUser a92af1059eb24-121f2436629si41676516c88.16 - gsmtp"
+2026-01-10 18:27:32 - email_validator.smtp - DEBUG - [smtp.py:144] - User not found: deepikakansal543@gmail.com
+2026-01-10 18:27:33 - email_validator.engine - INFO - [engine.py:91] - Validation complete for deepikakansal543@gmail.com: Invalid
+2026-01-10 18:27:33 - email_validator.workers - INFO - [workers.py:216] - Progress: 1/1 (100%)
+2026-01-10 18:27:33 - email_validator.workers - INFO - [workers.py:236] - Saved validated file: sample_validated_validated.csv
+2026-01-10 18:27:33 - email_validator.workers - INFO - [workers.py:260] - Saved summary file: sample_validated_summary.xlsx
+2026-01-10 18:27:33 - email_validator.workers - INFO - [workers.py:268] - Validation complete - Valid: 0, Invalid: 1, Likely Valid: 0, Errors: 0
+2026-01-10 18:27:33 - email_validator.workers - INFO - [workers.py:122] - Task a601cbeb-1aab-4eaf-8b3c-24ad1082fcbf completed successfully
+2026-01-10 18:28:35 - email_validator.workers - INFO - [workers.py:85] - Initialized ValidationWorker with 8 workers
+2026-01-10 18:28:35 - email_validator.main - INFO - [run.py:21] - ============================================================
+2026-01-10 18:28:35 - email_validator.main - INFO - [run.py:22] - Email Validator Application
+2026-01-10 18:28:35 - email_validator.main - INFO - [run.py:23] - ============================================================
+2026-01-10 18:28:35 - email_validator.main - INFO - [run.py:24] - Environment: development
+2026-01-10 18:28:35 - email_validator.main - INFO - [run.py:25] - Debug Mode: True
+2026-01-10 18:28:35 - email_validator.main - INFO - [run.py:26] - Max Workers: 8
+2026-01-10 18:28:35 - email_validator.main - INFO - [run.py:27] - Upload Folder: uploads
+2026-01-10 18:28:35 - email_validator.main - INFO - [run.py:28] - Output Folder: outputs
+2026-01-10 18:28:35 - email_validator.main - INFO - [run.py:29] - ============================================================
+2026-01-10 18:28:35 - email_validator.main - INFO - [run.py:36] - Starting Flask application...

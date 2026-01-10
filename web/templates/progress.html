@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Validation Progress</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .container {
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            padding: 40px;
+            max-width: 700px;
+            width: 100%;
+        }
+
+        h1 {
+            color: #333;
+            margin-bottom: 10px;
+            font-size: 32px;
+            text-align: center;
+        }
+
+        .status-text {
+            text-align: center;
+            color: #666;
+            margin-bottom: 30px;
+            font-size: 16px;
+        }
+
+        .progress-section {
+            margin-bottom: 30px;
+        }
+
+        .progress-bar-container {
+            background: #f0f0f0;
+            border-radius: 15px;
+            height: 30px;
+            overflow: hidden;
+            margin-bottom: 15px;
+            position: relative;
+        }
+
+        .progress-bar {
+            background: linear-gradient(90deg, #667eea 0%, #764ba2 100%);
+            height: 100%;
+            transition: width 0.3s ease;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: 600;
+            font-size: 14px;
+            min-width: 0;
+        }
+
+        .progress-text {
+            text-align: center;
+            color: #666;
+            font-size: 14px;
+        }
+
+        .spinner {
+            border: 4px solid #f3f3f3;
+            border-top: 4px solid #667eea;
+            border-radius: 50%;
+            width: 60px;
+            height: 60px;
+            animation: spin 1s linear infinite;
+            margin: 20px auto;
+        }
+
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 15px;
+            margin-bottom: 30px;
+        }
+
+        .stat-card {
+            background: #f8f9ff;
+            padding: 20px;
+            border-radius: 12px;
+            text-align: center;
+            border: 2px solid #e8ebff;
+        }
+
+        .stat-number {
+            font-size: 32px;
+            font-weight: 700;
+            color: #667eea;
+            margin-bottom: 5px;
+        }
+
+        .stat-label {
+            color: #666;
+            font-size: 14px;
+            font-weight: 500;
+        }
+
+        .results-section {
+            display: none;
+        }
+
+        .results-section.show {
+            display: block;
+        }
+
+        .success-icon {
+            font-size: 80px;
+            text-align: center;
+            margin: 20px 0;
+        }
+
+        .download-section {
+            background: #f8f9ff;
+            padding: 25px;
+            border-radius: 12px;
+            margin-bottom: 20px;
+        }
+
+        .download-title {
+            font-size: 18px;
+            font-weight: 600;
+            color: #333;
+            margin-bottom: 15px;
+        }
+
+        .download-btn {
+            display: block;
+            width: 100%;
+            padding: 15px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            text-decoration: none;
+            border-radius: 10px;
+            text-align: center;
+            font-weight: 600;
+            margin-bottom: 10px;
+            transition: transform 0.2s ease;
+        }
+
+        .download-btn:hover {
+            transform: translateY(-2px);
+        }
+
+        .secondary-btn {
+            display: block;
+            width: 100%;
+            padding: 15px;
+            background: white;
+            color: #667eea;
+            text-decoration: none;
+            border: 2px solid #667eea;
+            border-radius: 10px;
+            text-align: center;
+            font-weight: 600;
+            transition: all 0.2s ease;
+        }
+
+        .secondary-btn:hover {
+            background: #f8f9ff;
+        }
+
+        .error-section {
+            display: none;
+            background: #fee;
+            padding: 25px;
+            border-radius: 12px;
+            border: 2px solid #fcc;
+        }
+
+        .error-section.show {
+            display: block;
+        }
+
+        .error-icon {
+            font-size: 60px;
+            text-align: center;
+            margin-bottom: 15px;
+        }
+
+        .error-message {
+            color: #c33;
+            text-align: center;
+            font-size: 16px;
+            margin-bottom: 20px;
+        }
+
+        .duration-text {
+            text-align: center;
+            color: #999;
+            font-size: 14px;
+            margin-top: 15px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>📧 Email Validation</h1>
+        <p class="status-text" id="statusText">Processing your file...</p>
+
+        <!-- Processing Section -->
+        <div class="progress-section" id="processingSection">
+            <div class="progress-bar-container">
+                <div class="progress-bar" id="progressBar" style="width: 0%">
+                    <span id="percentageText">0%</span>
+                </div>
+            </div>
+            <div class="progress-text" id="progressText">Initializing...</div>
+            <div class="spinner"></div>
+        </div>
+
+        <!-- Results Section -->
+        <div class="results-section" id="resultsSection">
+            <div class="success-icon">✅</div>
+            
+            <div class="stats-grid" id="statsGrid">
+                <div class="stat-card">
+                    <div class="stat-number" id="totalEmails">0</div>
+                    <div class="stat-label">Total Emails</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number" style="color: #10b981;" id="validEmails">0</div>
+                    <div class="stat-label">Valid</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number" style="color: #f59e0b;" id="likelyValidEmails">0</div>
+                    <div class="stat-label">Likely Valid</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number" style="color: #ef4444;" id="invalidEmails">0</div>
+                    <div class="stat-label">Invalid</div>
+                </div>
+            </div>
+
+            <div class="download-section">
+                <div class="download-title">📥 Download Results</div>
+                <a href="#" class="download-btn" id="downloadValidated">
+                    Download Validated File
+                </a>
+                <a href="#" class="download-btn" id="downloadSummary">
+                    Download Summary Report
+                </a>
+            </div>
+
+            <a href="/" class="secondary-btn">Validate Another File</a>
+            
+            <div class="duration-text" id="durationText"></div>
+        </div>
+
+        <!-- Error Section -->
+        <div class="error-section" id="errorSection">
+            <div class="error-icon">❌</div>
+            <div class="error-message" id="errorMessage">An error occurred</div>
+            <a href="/" class="secondary-btn">Try Again</a>
+        </div>
+    </div>
+
+    <script>
+        const urlParams = new URLSearchParams(window.location.search);
+        const taskId = urlParams.get('task_id');
+
+        if (!taskId) {
+            window.location.href = '/';
+        }
+
+        const processingSection = document.getElementById('processingSection');
+        const resultsSection = document.getElementById('resultsSection');
+        const errorSection = document.getElementById('errorSection');
+        const statusText = document.getElementById('statusText');
+        const progressBar = document.getElementById('progressBar');
+        const percentageText = document.getElementById('percentageText');
+        const progressText = document.getElementById('progressText');
+
+        let pollInterval;
+
+        async function checkProgress() {
+            try {
+                const response = await fetch(`/progress/${taskId}`);
+                const data = await response.json();
+
+                if (data.error) {
+                    showError('Task not found');
+                    return;
+                }
+
+                if (data.status === 'processing') {
+                    updateProgress(data);
+                } else if (data.status === 'done') {
+                    showResults(data);
+                    clearInterval(pollInterval);
+                } else if (data.status === 'error') {
+                    showError(data.error || 'An error occurred during validation');
+                    clearInterval(pollInterval);
+                }
+            } catch (error) {
+                console.error('Error checking progress:', error);
+            }
+        }
+
+        function updateProgress(data) {
+            const percentage = data.percentage || 0;
+            progressBar.style.width = `${percentage}%`;
+            percentageText.textContent = `${percentage.toFixed(1)}%`;
+            progressText.textContent = `Processing ${data.current || 0} of ${data.total || 0} emails...`;
+        }
+
+        function showResults(data) {
+            processingSection.style.display = 'none';
+            resultsSection.classList.add('show');
+            statusText.textContent = 'Validation Complete!';
+
+            const summary = data.summary || {};
+            document.getElementById('totalEmails').textContent = summary.total || 0;
+            document.getElementById('validEmails').textContent = summary.valid || 0;
+            document.getElementById('likelyValidEmails').textContent = summary.likely_valid || 0;
+            document.getElementById('invalidEmails').textContent = summary.invalid || 0;
+
+            // Set download links
+            const files = data.files || {};
+            if (files['Validated File']) {
+                document.getElementById('downloadValidated').href = `/download/${files['Validated File']}`;
+            }
+            if (files['Summary Report']) {
+                document.getElementById('downloadSummary').href = `/download/${files['Summary Report']}`;
+            }
+
+            // Show duration if available
+            if (data.duration) {
+                document.getElementById('durationText').textContent = 
+                    `Completed in ${data.duration} seconds`;
+            }
+        }
+
+        function showError(message) {
+            processingSection.style.display = 'none';
+            errorSection.classList.add('show');
+            statusText.textContent = 'Validation Failed';
+            document.getElementById('errorMessage').textContent = message;
+        }
+
+        // Start polling
+        checkProgress();
+        pollInterval = setInterval(checkProgress, 1000);
+    </script>
+</body>
+</html>
